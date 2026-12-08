@@ -51,11 +51,6 @@ An iPhone companion for Chessnut electronic chessboards, now live on the [App St
 
 <p align="center">
   <img src="assets/chessory-rated.png" width="240" alt="Chessory: every move, rated" />
-  <img src="assets/chessory-board.png" width="240" alt="Chessory: play on a real board" />
-  <img src="assets/chessory-report.png" width="240" alt="Chessory: see how you played" />
-</p>
-<p align="center">
-  <img src="assets/chessory-live.png" width="240" alt="Chessory: watch friends play live" />
   <img src="assets/chessory-clock.png" width="240" alt="Chessory: a clock built in" />
   <img src="assets/chessory-games.png" width="240" alt="Chessory: every game, saved" />
 </p>
